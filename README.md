@@ -9,9 +9,9 @@ study hours, sleep hours, and attendance.
 - Random Forest
 
 ## Results
-- Logistic Regression Accuracy: [paste your number]
-- Random Forest Accuracy: [paste your number]
-- Winner: [paste your answer]
+- Logistic Regression Accuracy: 0.90
+- Random Forest Accuracy: 1.00
+- Winner: Random Forest
 
 ## Most important feature
 [paste your answer] — this made the biggest difference

@@ -14,7 +14,12 @@ study hours, sleep hours, and attendance.
 - Winner: Random Forest
 
 ## Most important feature
-[paste your answer] — this made the biggest difference
+Feature Importances:
+  study_hours: 0.491
+  sleep_hours: 0.102
+  attendance: 0.407
+  
+study_hours — this made the biggest difference
 in predicting whether a student passes.
 
 ## How to run
